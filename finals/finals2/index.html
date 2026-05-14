@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Final Task 2 - Flexbox</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f4f4f4;
+    }
+
+    h2 {
+      margin-top: 40px;
+    }
+
+    .box {
+      padding: 10px;
+      background: #ddd;
+      border: 1px solid #999;
+      text-align: center;
+    }
+
+    
+    .flex-2 {
+      display: flex;
+      gap: 10px;
+    }
+    .flex-2 .item1 { width: 200px; background: #b3d9ff; }
+    .flex-2 .item2 { width: 75px; background: #ffb3b3; }
+
+    .flex-3 {
+      display: flex;
+      gap: 10px;
+    }
+    .flex-3 .item1 { width: 50px; background: #c2f0c2; }
+    .flex-3 .item2 { flex: 1; background: #add8e6; }
+    .flex-3 .item3 { width: 75px; background: #ffcccb; }
+
+
+    .flex-4 {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .flex-4 div {
+      background: #eee;
+      padding: 10px;
+      border: 1px solid #aaa;
+    }
+
+
+    .flex-border {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 50px;
+      border: 2px solid gray;
+      padding: 0 10px;
+      background: #fafafa;
+    }
+
+   
+    .layout {
+      display: flex;
+      flex-direction: column;
+      border: 2px solid #999;
+      margin-top: 40px;
+    }
+
+    header {
+      background: #dcd6b8;
+      padding: 20px;
+      border-bottom: 2px solid yellow;
+    }
+
+    .main {
+      display: flex;
+    }
+
+    .left-nav {
+      background: #5aa85a;
+      padding: 20px;
+      border-right: 2px solid yellow;
+      flex: 3;
+    }
+
+    .right-content {
+      background: #5aa85a;
+      padding: 20px;
+      flex: 7;
+    }
+
+    footer {
+      background: #dcd6b8;
+      padding: 20px;
+      border-top: 2px solid yellow;
+    }
+
+    
+    @media (max-width: 799px) {
+      .main {
+        flex-direction: column;
+      }
+
+      .right-content {
+        order: 1;
+      }
+
+      .left-nav {
+        order: 2;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Final Task 2: Flexbox</h1>
+
+ 
+  <div class="flex-2">
+    <div class="box item1">200px</div>
+    <div class="box item2">75px</div>
+  </div>
+
+
+  <div class="flex-3">
+    <div class="box item1">50px</div>
+    <div class="box item2">remaining space</div>
+    <div class="box item3">75px</div>
+  </div>
+
+  
+  
+  <div class="flex-4">
+    <div>item1</div>
+    <div>item2</div>
+    <div>item3</div>
+    <div>item4</div>
+  </div>
+
+ 
+
+  <div class="flex-border">
+    <div class="box">item1</div>
+    <div class="box">item2</div>
+  </div>
+
+ 
+  <div class="layout">
+    <header>This is a Header</header>
+
+    <div class="main">
+      <section class="left-nav">Section left-nav</section>
+      <section class="right-content">Section right-nav</section>
+    </div>
+
+    <footer>This is a footer</footer>
+  </div>
+
+</body>
+</html>

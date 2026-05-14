@@ -1,0 +1,269 @@
+/* =========================================
+   BASE STYLES
+========================================= */
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+body.none {
+  margin: 20px;
+}
+
+/* =========================================
+   THEME 1: Modern Indigo
+========================================= */
+body.theme-1 {
+  background-color: #f1f5f9;
+  margin: 0;
+  padding: 50px 0;
+  color: #334155;
+}
+
+.theme-1 .site-wrapper {
+  margin: 0 auto;
+}
+
+.theme-1 header {
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  color: #ffffff;
+  padding: 40px 40px;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+}
+
+.theme-1 header h1 {
+  margin: 0 0 10px 0;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.theme-1 header p { margin: 0; opacity: 0.9; }
+
+.theme-1 main {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  display: flex;
+  gap: 30px;
+}
+
+.theme-1 nav { width: 200px; flex-shrink: 0; }
+.theme-1 nav ul { list-style: none; padding: 0; margin: 0; }
+.theme-1 nav li {
+  background-color: #f8fafc;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid #e2e8f0;
+}
+.theme-1 nav li:hover { background-color: #e0e7ff; color: #4f46e5; border-color: #c7d2fe; }
+.theme-1 nav li.active { background-color: #4f46e5; color: white; font-weight: bold; border-color: #4f46e5; }
+
+.theme-1 section { flex-grow: 1; }
+.theme-1 section h2 { color: #1e293b; font-size: 28px; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+.theme-1 section a { color: #4f46e5; text-decoration: none; font-weight: 500; }
+.theme-1 section a:hover { text-decoration: underline; color: #312e81; }
+
+.theme-1 aside {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #4f46e5;
+  margin-top: 20px;
+}
+.theme-1 aside h3 { margin-top: 0; color: #0f172a; }
+
+.theme-1 footer {
+  padding: 20px 40px;
+  border-radius: 0 0 12px 12px;
+  background-color: #f8fafc;
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* =========================================
+   THEME 2: Warm Terracotta
+========================================= */
+body.theme-2 {
+  background-color: #faf8f5;
+  color: #4a3f35;
+  margin: 0;
+  padding: 40px;
+  font-family: Georgia, serif;
+}
+
+.theme-2 .site-wrapper {
+  margin: 0 auto;
+}
+
+.theme-2 header {
+  border-bottom: 3px solid #d97706;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+.theme-2 header h1 { color: #d97706; font-size: 42px; font-weight: normal; margin: 0; }
+.theme-2 header p { font-style: italic; color: #78716c; margin-top: 5px; }
+
+.theme-2 main { display: flex; flex-direction: row-reverse; gap: 40px; }
+
+.theme-2 nav { width: 180px; }
+.theme-2 nav ul { padding: 0; margin-top: 0;}
+.theme-2 nav li {
+  list-style: none;
+  padding: 8px 0;
+  border-bottom: 1px solid #e7e5e4;
+  color: #a8a29e;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+.theme-2 nav li:hover, .theme-2 nav li.active { color: #d97706; font-weight: bold; border-bottom-color: #d97706; }
+
+.theme-2 section { flex-grow: 1; }
+.theme-2 section h2 { color: #292524; font-size: 26px; font-weight: normal; margin-top: 0;}
+.theme-2 section a { color: #d97706; text-decoration: underline; text-decoration-style: dotted; }
+
+.theme-2 aside {
+  background-color: #f5f5f4;
+  padding: 25px;
+  margin: 30px 0;
+  font-style: italic;
+  border: 1px solid #e7e5e4;
+}
+.theme-2 aside h3 { margin-top: 0; font-family: sans-serif; font-size: 13px; text-transform: uppercase; color: #a8a29e; }
+
+.theme-2 footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e7e5e4;
+  font-size: 13px;
+  color: #a8a29e;
+  text-align: justify;
+}
+
+/* =========================================
+   THEME 3: Bold Teal & Navy
+========================================= */
+body.theme-3 {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  margin: 0;
+}
+
+.theme-3 header {
+  background-color: #14b8a6;
+  padding: 50px 20px;
+  text-align: center;
+  color: #0f172a;
+}
+.theme-3 header h1 { margin: 0; font-size: 48px; text-transform: uppercase; letter-spacing: 2px; }
+
+.theme-3 main {
+  margin: -30px auto 0;
+  background: #1e293b;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border-radius: 8px;
+}
+
+.theme-3 nav ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+.theme-3 nav li {
+  list-style: none;
+  padding: 10px 20px;
+  background: #0f172a;
+  color: #94a3b8;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.theme-3 nav li:hover, .theme-3 nav li.active { background: #14b8a6; color: #0f172a; }
+
+.theme-3 section h2 { color: #14b8a6; margin-top: 0; }
+.theme-3 section a { color: #5eead4; }
+
+.theme-3 aside {
+  background: #334155;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+.theme-3 aside h3 { color: #f8fafc; margin-top: 0; }
+
+.theme-3 footer {
+  margin: 20px auto;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* =========================================
+   THEME 4: Cyberpunk Neon
+========================================= */
+body.theme-4 {
+  background-color: #000000;
+  color: #a1a1aa;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.theme-4 .site-wrapper {
+  margin: 0 auto;
+}
+
+.theme-4 header, .theme-4 main, .theme-4 footer {
+  border: 2px solid #ec4899;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px #ec489944, inset 0 0 10px #ec489944;
+}
+
+.theme-4 header h1 { color: #ec4899; text-shadow: 0 0 5px #ec4899; margin-top: 0; }
+.theme-4 header p { color: #06b6d4; }
+
+.theme-4 main {
+  display: grid;
+  grid-template-areas: "nav section" "aside section";
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+}
+.theme-4 nav { grid-area: nav; }
+.theme-4 section { grid-area: section; border-left: 2px dashed #ec4899; padding-left: 20px; }
+.theme-4 aside { grid-area: aside; border: 1px solid #06b6d4; padding: 15px; color: #06b6d4; height: fit-content; }
+.theme-4 aside h3 { margin-top: 0; text-shadow: 0 0 5px #06b6d4; }
+
+.theme-4 nav ul { padding: 0; list-style: square inside; color: #ec4899; margin-top: 0; }
+.theme-4 nav li { cursor: pointer; margin-bottom: 10px; }
+.theme-4 nav li:hover, .theme-4 nav li.active { color: #06b6d4; text-shadow: 0 0 5px #06b6d4; }
+
+.theme-4 section h2 { color: #ec4899; margin-top: 0;}
+.theme-4 section a { color: #06b6d4; text-decoration: none; border-bottom: 1px solid #06b6d4; }
+
+.theme-4 footer { color: #ec4899; font-size: 12px; }
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media screen and (max-width: 800px) {
+  .theme-1 main, .theme-2 main, .theme-4 main { flex-direction: column; grid-template-columns: 1fr; grid-template-areas: "nav" "section" "aside"; }
+  .theme-1 nav, .theme-2 nav { width: 100%; display: flex; flex-wrap: wrap; gap: 10px; }
+  .theme-1 nav li, .theme-2 nav li { flex: 1; text-align: center; }
+  .theme-3 nav ul { flex-wrap: wrap; }
+  .theme-4 section { border-left: none; border-top: 2px dashed #ec4899; padding-left: 0; padding-top: 20px; }
+}

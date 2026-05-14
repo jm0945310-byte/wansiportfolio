@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab Task</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 40px;
+        }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        input {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            margin-top: 10px;
+        }
+
+        .user-info input {
+            display: block;
+            width: 250px;
+            margin-bottom: 10px;
+        }
+
+        .survey-card {
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+            display: inline-block;
+            width: 75%;
+            vertical-align: middle;
+        }
+
+        .survey-buttons {
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+
+        .survey-buttons button {
+            padding: 5px 12px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+
+        /* Google Section */
+        .google-section {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .google-section img {
+            width: 200px;
+            margin-bottom: 20px;
+        }
+
+        .google-search {
+            width: 80%;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+        }
+
+        /* Sign Up Section */
+        .name-row {
+            display: flex;
+            gap: 10px;
+        }
+
+        .name-row input {
+            width: 50%;
+        }
+
+        .signup-section input[type="email"] {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .signup-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .signup-btn:hover {
+            background-color: #2f6edb;
+        }
+
+        .ride-section input {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        .ride-buttons {
+            width: 500px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .request-btn {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .black-btn {
+            background-color: black;
+            color: white;
+        }
+
+        .black-btn:hover {
+            background-color: #333;
+        }
+
+        .gray-btn {
+            background-color: #ccc;
+        }
+
+        .gray-btn:hover {
+            background-color: #aaa;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="user-info">
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+    </div>
+
+    <div>
+        <div class="survey-card">
+            Thanks for chatting with our customer support. Would you like to take our quick survey?
+        </div>
+        <div class="survey-buttons">
+            <button>Yes</button>
+            <button>No</button>
+        </div>
+    </div>
+
+
+    
+    <div class="google-section">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png">
+        <br>
+        <input type="text" class="google-search" placeholder="Search Google or type a URL">
+    </div>
+
+    <div class="signup-section">
+        <div class="name-row">
+            <input type="text" placeholder="First name">
+            <input type="text" placeholder="Last name">
+        </div>
+        <input type="email" placeholder="Email">
+        <button class="signup-btn">Sign Up</button>
+    </div>
+
+    <h2>Request a ride now</h2>
+    <div class="ride-section">
+        <input type="text" placeholder="Enter pickup location">
+        <input type="text" placeholder="Enter destination">
+        <div class="ride-buttons">
+            <button class="request-btn black-btn">Request now</button>
+            <button class="request-btn gray-btn">Schedule for later</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

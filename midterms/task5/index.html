@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOHN MICHAEL | PREMIUM RESUME</title>
+    <style>
+     
+      @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap");
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background: #0f172a;
+        background-image: radial-gradient(
+          circle at top right,
+          #1e293b,
+          #0f172a
+        );
+        font-family: "Inter", sans-serif;
+        padding: 40px 20px;
+        color: #334155;
+      }
+
+     
+      .quick-nav {
+        background: #1e293b;
+        padding: 15px;
+        text-align: center;
+        border-radius: 12px;
+        margin: 0 auto 30px;
+        max-width: 900px;
+        font-size: 14px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        border: 1px solid #334155;
+      }
+      .quick-nav strong {
+        color: #fff;
+        margin-right: 15px;
+        font-family: "Outfit";
+      }
+      .quick-nav a {
+        color: #93c5fd;
+        text-decoration: none;
+        margin: 0 10px;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      .quick-nav a:hover {
+        color: #fff;
+      }
+
+      
+      .resume-container {
+        background: #ffffff;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 50px;
+        border-radius: 16px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+        display: grid;
+        grid-template-columns: 280px 1fr;
+        gap: 50px;
+      }
+
+    
+      .sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+      }
+
+      .profile-pic-container {
+        text-align: center;
+      }
+      .profile-pic-container img {
+        width: 190px;
+        height: 190px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        border: 5px solid #ffffff;
+        outline: 2px solid #e2e8f0;
+        outline-offset: 4px;
+      }
+
+      .contact-block {
+        background: #f8fafc;
+        padding: 25px;
+        border-radius: 16px;
+        border: 1px solid #f1f5f9;
+      }
+      .contact-block b {
+        display: block;
+        color: #0f172a;
+        margin-top: 15px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+      .contact-block b:first-child {
+        margin-top: 0;
+      }
+      .contact-block a,
+      .contact-block span {
+        color: #64748b;
+        font-size: 14px;
+        text-decoration: none;
+        display: block;
+        margin-top: 4px;
+        font-weight: 500;
+      }
+      .contact-block a:hover {
+        color: #3b82f6;
+      }
+
+      /* SKILLS PILLS */
+      .skills-section h2 {
+        font-size: 16px;
+        color: #0f172a;
+        margin-bottom: 15px;
+        font-family: "Outfit";
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+      }
+      .skill-pill {
+        background: #f1f5f9;
+        color: #475569;
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 500;
+        display: inline-block;
+        margin: 0 8px 8px 0;
+        border: 1px solid #e2e8f0;
+        transition: all 0.2s;
+      }
+      .skill-pill:hover {
+        background: #e0e7ff;
+        color: #4f46e5;
+        border-color: #c7d2fe;
+      }
+      .skill-desc {
+        display: block;
+        font-size: 12px;
+        color: #64748b;
+        margin: 5px 0 15px 0;
+        line-height: 1.5;
+      }
+
+      /* RIGHT MAIN CONTENT */
+      .main-content {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .header-text {
+        margin-bottom: 10px;
+        border-bottom: 2px solid #f8fafc;
+        padding-bottom: 30px;
+      }
+      .header-text h1 {
+        font-family: "Outfit", sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        color: #0f172a;
+        letter-spacing: -1px;
+        line-height: 1.1;
+        margin-bottom: 8px;
+      }
+      .header-text h3 {
+        font-family: "Outfit", sans-serif;
+        font-size: 18px;
+        color: #3b82f6;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 2.5px;
+      }
+
+      .section-heading {
+        font-family: "Outfit", sans-serif;
+        font-size: 22px;
+        color: #0f172a;
+        font-weight: 800;
+        margin-bottom: 25px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .section-heading::before {
+        content: "";
+        width: 24px;
+        height: 4px;
+        background: #3b82f6;
+        border-radius: 4px;
+      }
+
+      .job-item {
+        margin-bottom: 25px;
+        position: relative;
+        padding-left: 24px;
+        border-left: 2px solid #e2e8f0;
+      }
+      .job-item::before {
+        content: "";
+        position: absolute;
+        left: -7px;
+        top: 6px;
+        width: 12px;
+        height: 12px;
+        background: #3b82f6;
+        border-radius: 50%;
+        box-shadow: 0 0 0 4px #eff6ff;
+      }
+      .job-item strong {
+        display: block;
+        font-size: 18px;
+        color: #0f172a;
+        margin-bottom: 4px;
+        font-weight: 600;
+      }
+      .job-item .location {
+        color: #64748b;
+        font-size: 15px;
+        font-style: italic;
+      }
+      .job-item .date {
+        display: inline-block;
+        background: #eff6ff;
+        color: #3b82f6;
+        padding: 4px 12px;
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: 700;
+        margin: 8px 0;
+      }
+      .job-item ul {
+        margin-top: 12px;
+        padding-left: 20px;
+        color: #475569;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+      .job-item ul li {
+        margin-bottom: 6px;
+      }
+
+      /* REFERENCE TABLE */
+      .table-responsive {
+        width: 100%;
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 5px;
+        font-size: 13px;
+      }
+      th {
+        background: #f8fafc;
+        color: #0f172a;
+        padding: 14px;
+        text-align: left;
+        font-weight: 600;
+        border-bottom: 2px solid #e2e8f0;
+        font-family: "Outfit";
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 12px;
+      }
+      td {
+        padding: 14px;
+        border-bottom: 1px solid #f1f5f9;
+        color: #475569;
+        font-weight: 500;
+      }
+      tr:last-child td {
+        border-bottom: none;
+      }
+      td a {
+        color: #3b82f6;
+        text-decoration: none;
+      }
+      td a:hover {
+        text-decoration: underline;
+      }
+
+    
+      .action-links {
+        text-align: center;
+        margin-top: 20px;
+        grid-column: 1 / -1;
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+      }
+      .btn {
+        display: inline-block;
+        padding: 14px 28px;
+        border-radius: 30px;
+        font-family: "Outfit";
+        font-weight: 600;
+        text-decoration: none;
+        font-size: 14px;
+        transition: all 0.3s ease;
+      }
+      .btn-primary {
+        background: #3b82f6;
+        color: #fff;
+        box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+        border: 2px solid #3b82f6;
+      }
+      .btn-primary:hover {
+        background: #2563eb;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+      }
+      .btn-secondary {
+        background: #ffffff;
+        color: #64748b;
+        border: 2px solid #e2e8f0;
+      }
+      .btn-secondary:hover {
+        background: #f1f5f9;
+        color: #0f172a;
+        transform: translateY(-2px);
+        border-color: #cbd5e1;
+      }
+
+      @media (max-width: 850px) {
+        .resume-container {
+          grid-template-columns: 1fr;
+          padding: 40px 25px;
+          gap: 40px;
+        }
+        .sidebar {
+          order: 2;
+          margin-top: 10px;
+          border-top: 2px dashed #e2e8f0;
+          padding-top: 40px;
+          gap: 25px;
+        }
+        .profile-pic-container {
+          order: -1;
+          margin-bottom: 20px;
+        }
+        .header-text {
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+  
+    <div class="quick-nav">
+      <strong>Navigate:</strong>
+      <a href="#education">Education</a> |
+      <a href="#experience">Experience</a> | <a href="#skills">Skills</a> |
+      <a href="#reference">References</a>
+    </div>
+
+ 
+    <div class="resume-container">
+      <!-- LEFT SIDEBAR -->
+      <div class="sidebar">
+        <div class="profile-pic-container">
+          <img
+            src="jm.jpg.jpg"
+            alt="Profile Picture"
+            onerror="
+              this.src =
+                'https://ui-avatars.com/api/?name=John+Michael&background=0D8ABC&color=fff&size=200'
+            "
+          />
+        </div>
+
+        <div class="contact-block">
+          <b>Location</b>
+          <span>San Nicolas Poblacion Concepcion, Tarlac</span>
+
+          <b>Email</b>
+          <a href="mailto:johnnmichaelp19@gmail.com"
+            >johnnmichaelp19@gmail.com</a
+          >
+
+          <b>Phone</b>
+          <span>+63 991 693 1798</span>
+        </div>
+
+        <div class="skills-section" id="skills">
+          <h2>Hardware Skills</h2>
+          <span class="skill-pill">Electric - EIM</span>
+          <span class="skill-desc"
+            >Knowledgeable in assembling and connecting electrical wires, basic
+            electrical circuits, and troubleshooting hardware issues.</span
+          >
+
+          <h2 style="margin-top: 10px">Software Skills</h2>
+          <span class="skill-pill">JAVA</span>
+          <span class="skill-desc">Object-oriented programming</span>
+          <span class="skill-pill">Python</span>
+          <span class="skill-desc">Scripting and automation</span>
+
+          <h2 style="margin-top: 10px">Additional Skills</h2>
+          <span class="skill-pill">Graphic Design</span>
+          <span class="skill-desc"
+            >Creating logos, posters, and digital artwork</span
+          >
+
+          <span class="skill-pill">Adaptability</span>
+          <span class="skill-desc"
+            >Quickly adjusting to new technologies and environments</span
+          >
+
+          <span class="skill-pill">Arts</span>
+          <span class="skill-desc">Traditional and digital art techniques</span>
+
+          <span class="skill-pill">Time Management</span>
+          <span class="skill-desc"
+            >Efficient task prioritization and deadline management</span
+          >
+        </div>
+      </div>
+
+      <!-- RIGHT MAIN CONTENT -->
+      <div class="main-content">
+        <div class="header-text">
+          <h1>JOHN MICHAEL P. NERISON</h1>
+          <h3>IT Student</h3>
+        </div>
+
+        <div id="experience">
+          <h2 class="section-heading">Work Experience</h2>
+          <div class="job-item">
+            <strong>GSM, PH</strong>
+            <span class="location">Web Developer</span>
+            <br />
+            <span class="date">2025</span>
+            <ul>
+              <li>Graphic Designer</li>
+              <li>Logo and Poster Making</li>
+              <li>Digital artwork creation for various platforms</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="education">
+          <h2 class="section-heading">Education</h2>
+          <div class="job-item">
+            <strong>College BSIT</strong>
+            <span class="location">Pampanga State Agricultural University</span>
+            <br />
+            <span class="date">2026 - Present</span>
+            <br />
+            <span
+              class="date"
+              style="background: #f1f5f9; color: #475569; margin-top: 4px"
+              >2025 First Semester</span
+            >
+          </div>
+
+          <div class="job-item">
+            <strong>Senior High School</strong>
+            <span class="location"
+              >Benigno S. Aquino National High School (ABM)</span
+            >
+            <br />
+            <span class="date">2023 - 2025</span>
+          </div>
+
+          <div class="job-item">
+            <strong>Junior High School</strong>
+            <span class="location">Benigno S. Aquino National High School</span>
+            <br />
+            <span class="date">2019 - 2023</span>
+          </div>
+
+          <div class="job-item">
+            <strong>Elementary School</strong>
+            <span class="location">Concepcion South Elementary School</span>
+            <br />
+            <span class="date">Graduated 2019</span>
+          </div>
+        </div>
+
+        <div id="reference">
+          <h2 class="section-heading">Character Reference</h2>
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Full Name</th>
+                  <th>Designation</th>
+                  <th>Email</th>
+                  <th>Contact Number</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>JOHN MICHAEL P NERISON</td>
+                  <td>Student</td>
+                  <td>
+                    <a href="mailto:johnnmichaelp19@gmail.com"
+                      >johnnmichaelp19@gmail.com</a
+                    >
+                  </td>
+                  <td>09770487261</td>
+                </tr>
+                <tr>
+                  <td>Domet Nerison</td>
+                  <td>DUBAI - OFW</td>
+                  <td>N/A</td>
+                  <td>09922744292</td>
+                </tr>
+                <tr>
+                  <td>Shaine</td>
+                  <td>Student</td>
+                  <td>
+                    <a href="mailto:shainenerison@gmail.com"
+                      >shainenerison@gmail.com</a
+                    >
+                  </td>
+                  <td>09996523989</td>
+                </tr>
+                <tr>
+                  <td>Jerry M. Nerison</td>
+                  <td>Construction Worker</td>
+                  <td>N/A</td>
+                  <td>N/A</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM ACTIONS -->
+      <div class="action-links">
+        <a href="sourceCode.png" target="_blank" class="btn btn-primary"
+          >View Source Code</a
+        >
+        <a href="#top" class="btn btn-secondary">↑ Back to Top</a>
+      </div>
+    </div>
+  </body>
+</html>
